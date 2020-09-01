@@ -1,8 +1,4 @@
 <p align="center">
-<h5 align="center">Prototipo Usuarios</h5>
-</p>
-
-<p align="center">
 <em style="text-align: center;">
 Página de inicio
 </em>
