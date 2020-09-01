@@ -7,7 +7,7 @@
 Página de inicio
 </em>
 <br></br>
-<img src="https://storage.googleapis.com/memoriatfg/Diapositiva1.JPG" width="250">
+<img src="https://storage.googleapis.com/memoriatfg/Diapositiva1.JPG" width="280">
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@ Página de inicio
 Registro
 </em>
 <br></br>
-<img src="https://storage.googleapis.com/memoriatfg/Diapositiva3.JPG" width="250">
+<img src="https://storage.googleapis.com/memoriatfg/Diapositiva3.JPG" width="280">
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@ Registro
 Formulario registro usuarios
 </em>
 <br></br>
-<img src="https://storage.googleapis.com/memoriatfg/Diapositiva3.JPG" width="250">
+<img src="https://storage.googleapis.com/memoriatfg/Diapositiva3.JPG" width="280">
 </p>
 
 <p align="center">
@@ -31,5 +31,5 @@ Formulario registro usuarios
 Listado centros deportivos
 </em>
 <br></br>
-<img src="https://storage.googleapis.com/memoriatfg/Diapositiva7.JPG" width="250">
+<img src="https://storage.googleapis.com/memoriatfg/Diapositiva7.JPG" width="280">
 </p>
