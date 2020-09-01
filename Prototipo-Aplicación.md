@@ -1,2 +1,1 @@
-
-![Home usuarios](https://storage.googleapis.com/memoriatfg/Diapositiva1.JPG | width=100)
+<img src="https://storage.googleapis.com/memoriatfg/Diapositiva1.JPG" width="48">
