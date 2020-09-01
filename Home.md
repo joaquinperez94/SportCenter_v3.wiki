@@ -5,7 +5,7 @@ Bienvenido a la documentación de la aplicación SportCenter para la asignatura 
 Modelo de dominio
 </em>
 <br></br>
-<img src="https://storage.googleapis.com/memoriatfg/otros/Modelo-dominio.jpg">
+<img src="https://storage.googleapis.com/memoriatfg/otros/Modelo-dominio.JPG">
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@ Modelo de dominio
 Diagrama actores
 </em>
 <br></br>
-<img src="https://storage.googleapis.com/memoriatfg/otros/Diagrama-actores.jpg">
+<img src="https://storage.googleapis.com/memoriatfg/otros/Diagrama-actores.JPG">
 </p>
 
 <p align="center">
