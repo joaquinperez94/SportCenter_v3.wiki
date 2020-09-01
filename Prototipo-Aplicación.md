@@ -4,10 +4,10 @@
 
 
 
-</center>
-<p align="center">
-<img src="https://storage.googleapis.com/memoriatfg/Diapositiva1.JPG" width="250" alt>
-<em>
+<em style="text-align: center;">
 Página de inicio
 </em>
+<p align="center">
+<img src="https://storage.googleapis.com/memoriatfg/Diapositiva1.JPG" width="250">
+
 </p>
