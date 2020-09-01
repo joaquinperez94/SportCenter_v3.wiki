@@ -5,7 +5,7 @@ Planificación estimada
 <br></br>
 <img src="https://storage.googleapis.com/memoriatfg/diagrama_estimado.JPG">
 <br></br>
-[https://storage.googleapis.com/memoriatfg/diagrama_estimado.JPG](https://storage.googleapis.com/memoriatfg/diagrama_estimado.JPG)
+<a href="https://storage.googleapis.com/memoriatfg/diagrama_estimado.JPG">Ver más</a>
 </p>
 
 <p align="center">
