@@ -1,5 +1,5 @@
 <p align="center">
-### Prototipo Usuarios
+<h3>Prototipo Usuarios</h3>
 </p>
 
 <p align="center">
