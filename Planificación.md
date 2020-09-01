@@ -14,4 +14,6 @@ Planificación real
 </em>
 <br></br>
 <img src="https://storage.googleapis.com/memoriatfg/diagrama_real.JPG">
+<br></br>
+<a href="https://storage.googleapis.com/memoriatfg/diagrama_real.JPG">Ver más</a>
 </p>
