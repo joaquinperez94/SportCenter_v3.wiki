@@ -1,1 +1,1 @@
-<img src="https://storage.googleapis.com/memoriatfg/Diapositiva1.JPG" width="250">
+<img align="center" src="https://storage.googleapis.com/memoriatfg/Diapositiva1.JPG" width="250">
