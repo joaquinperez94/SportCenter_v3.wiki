@@ -1,1 +1,1 @@
-Bienvenido a la documentación de la aplicación SportCenter para la asignatura trabajo fin de grado 2020-2021. En esta wiki se recogerá documentación descriptiva que ha sido generada durante el desarrollo de este proyecto.
+Bienvenido a la documentación de la aplicación SportCenter para la asignatura trabajo fin de grado 2020-2021. En esta wiki se recogerán imágenes, diagramas, esquemas, flujos, etc, que han sido generados durante el desarrollo de este proyecto.
